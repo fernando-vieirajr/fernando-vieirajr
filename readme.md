@@ -13,9 +13,9 @@ Desenvolvimento de aplicações web escaláveis, resilientess e orientadas a boa
 
 ### Princípios
 
-* **Confiabilidade:** O software deve ser previsível, observável e resiliente em produção.
-* **Simplicidade:** Problemas complexos exigem soluções simples, diretas e pragmáticas.
-* **Manutenibilidade:** Código legível hoje garante a sustentabilidade e a evolução do sistema amanhã.
+* O software deve ser previsível, observável e resiliente em produção.
+* Problemas complexos exigem soluções simples e diretas.
+* Código legível hoje garante a sustentabilidade e a evolução do sistema amanhã.
 
 ---
 
